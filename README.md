@@ -32,6 +32,10 @@ select json_agg(row_to_json(t) order by t.slug) from (
   from "Author" a where a.status = 'PUBLISHED') t;
 ```
 
+## Page scripts
+
+Each page's script is `page.js` beside its `index.html`; the page loads `page.min.js`. After changing one, run `sh scripts/minify.sh` and commit both.
+
 ## Corrections
 
 A wrong or missing place? [Open an issue](https://github.com/azadbilik/xerite/issues), or better, fix it on Wikidata (the birthplace is P19, the place of death P20) and it comes through on the next build.
